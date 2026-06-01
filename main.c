@@ -7,17 +7,29 @@ int main()
     scanf("%d",&marks);
 
     if (marks>=75)
+    {
         printf("Grade:A");
+    }
+
     else if (75>marks && marks>=65)
+    {
+
         printf("Grade:B");
+    }
     else if (65>marks && marks>=55)
+    {
         printf("Grade:C");
+    }
     else if (55>marks && marks>=35)
+    {
         printf("Grade:S");
+    }
+
     else if (marks<35)
+    {
         printf("Grade:F");
-    else
-        printf("Invalid marks");
+    }
+
 
     return 0;
 
