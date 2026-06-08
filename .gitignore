@@ -1,7 +1,5 @@
-*.exe
-*.o
-*.obj
-*.depend
-bin/
 obj/
+bin/
+*.o
+*.depend
 *.layout
